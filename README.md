@@ -1,7 +1,13 @@
 # Orbit SE
 
-Six mobile-friendly games for practicing systems engineering. Start with Daily Five and revisit missed questions in Review.
+**[Play Orbit SE on your phone](https://manu-coder-space.github.io/orbit-se/)**
 
-[Play Orbit SE](https://manu-coder-space.github.io/orbit-se/) once GitHub Pages is enabled. To publish, open [Settings → Pages](https://github.com/manu-coder-space/orbit-se/settings/pages), select **Deploy from a branch**, choose **main** and **/ (root)**, then tap **Save**.
+Six systems engineering games for short study sessions. Start with Daily five, match concepts, distinguish verification from validation, or practise decisions in fictional lunar scenarios. Tap the logo to pause and use Review to revisit missed questions. The sprint timer keeps running when you leave.
 
-This is an independent study tool, not an official exam or a certification readiness assessment. No handbook PDF or personal study records are included.
+Use **Home screen** to add the game to a phone. Open online first and check for **Ready offline** before disconnecting. Only the game link is shared; progress stays in local browser storage. Clearing site data will erase it.
+
+Independent practice, not an official exam or endorsement by INCOSE. The Guide includes links to public reading materials. No handbook PDF or official exam items are included.
+
+## Hosting
+
+Static GitHub Pages site, with no build tools. Serve the root directory over HTTPS or localhost. Update the cache version in sw.js when changing a cached file.
