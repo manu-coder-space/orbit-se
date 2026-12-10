@@ -1,13 +1,29 @@
 # Orbit SE
 
-**[Play Orbit SE on your phone](https://manu-coder-space.github.io/orbit-se/)**
+[Open the one-week plan](https://manu-coder-space.github.io/orbit-se/week.html) · [Play the ten games](https://manu-coder-space.github.io/orbit-se/)
 
-Six systems engineering games for short study sessions. Start with Daily five, match concepts, distinguish verification from validation, or practise decisions in fictional lunar scenarios. Tap the logo to pause and use Review to revisit missed questions. The sprint timer keeps running when you leave.
+**Two hours total:** start Day 1. Days 1–6 each have four rounds of four questions with immediate feedback. Budget 16 minutes a day, including explanations. Day 7 is a 24-minute, 24-question mixed challenge. Check and change answers before submitting. The timer is a guide, not a cutoff. **Two hours per day** uses the same 120 core questions plus repeatable extra practice, with six suggested 20-minute blocks a day. Extra practice prioritizes mistakes and due questions and can include earlier material.
 
-Use **Home screen** to add the game to a phone. Open online first and check for **Ready offline** before disconnecting. Only the game link is shared; progress stays in local browser storage. Clearing site data will erase it.
+| Day | Focus | Core questions |
+|---|---|---:|
+|1|Systems, context and independent services|16|
+|2|Life cycles, agreements and organizational support|16|
+|3|Needs, requirements and design|16|
+|4|Integration, verification, validation and transition|16|
+|5|Risk, measurement, decisions and baselines|16|
+|6|Methods, tailoring, interfaces and support|16|
+|7|Final orbit, single-answer questions|24|
 
-Independent practice, not an official exam or endorsement by INCOSE. The Guide includes links to public reading materials. No handbook PDF or official exam items are included.
+**Go or hold:** challenge a proposed action. **Pick two:** choose both correct options. **Trace builder:** tap the events in order. **Flight math:** type a number and check the worked solution. The original six games and Daily five remain on the arcade screen. Select Review for the new week queue and the separate classic review queue.
+
+## Phone use
+
+Open online in your regular browser and use Home screen on the arcade page. Complete one online load before trying offline. The Share link button shares only the arcade URL. Progress is stored locally in this browser, not synced. Clearing site data can erase scores. The week clock tracks visible question and feedback time for guided days and day-linked extra practice, not menu time or unrelated arcade games. The separate classic sprint clock continues while away.
+
+## Sources and scope
+
+Original fictional exercises, not official examination items. Numerical values and scoring are for practice only. Further-reading references point to D. D. Walden et al. (eds.), *INCOSE Systems Engineering Handbook*, fourth edition, Wiley, 2015. No handbook file, figures or exam items are distributed. The [current exam](https://www.incose.org/certification/start-your-certification/taking-the-exam/) uses the fifth edition. Consult the [public learning objectives](https://www.incose.org/wp-content/uploads/2025/11/2025sehandbooklearningobjectivesflyer.pdf) and study that edition for final preparation. Scores do not predict exam performance.
 
 ## Hosting
 
-Static GitHub Pages site, with no build tools. Serve the root directory over HTTPS or localhost. Update the cache version in sw.js when changing a cached file.
+Static GitHub Pages site. No build tools. Keep index.html and week.html identical. The latter opens the plan directly based on its URL. Update the cache version in sw.js when changing a cached file. Keep all question IDs stable to preserve local review histories.
